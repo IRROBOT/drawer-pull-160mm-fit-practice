@@ -26,6 +26,6 @@ With a 20 mm drawer front and a 1 mm washer, a 25 mm screw would nominally reach
 
 [Download the 160 mm drawer pull STL](drawer-pull-160mm.stl) and import it in millimeters.
 
-[Read the original drawer pull modeling tutorial](https://reactor3d.xyz/en/tutorials/3d-printed-drawer-pull) from the Reactor 3D Team.
+[Read the original drawer pull modeling tutorial](https://web3dcad.com/en/tutorials/3d-printed-drawer-pull) from the Reactor 3D Team.
 
-[Reactor 3D homepage](https://reactor3d.xyz/)
+[Reactor 3D homepage](https://web3dcad.com/en)
